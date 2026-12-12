@@ -1,0 +1,180 @@
+{
+  "architecture": "ResNet18 (ImageNet Transfer Learning, Layer3+Layer4+FC Fine-Tuned)",
+  "dataset": {
+    "name": "iNaturalist Research-Grade Iris Flower Image Dataset",
+    "source": "iNaturalist API (quality_grade=research)",
+    "total_images": 450,
+    "train_images": 315,
+    "val_images": 66,
+    "test_images": 69,
+    "species_counts": {
+      "setosa": {
+        "total": 150,
+        "train": 105,
+        "val": 22,
+        "test": 23
+      },
+      "versicolor": {
+        "total": 150,
+        "train": 105,
+        "val": 22,
+        "test": 23
+      },
+      "virginica": {
+        "total": 150,
+        "train": 105,
+        "val": 22,
+        "test": 23
+      }
+    },
+    "note": "Completely separate photographic dataset from Fisher's 150-record numerical Iris dataset."
+  },
+  "best_val_accuracy": 0.6212,
+  "test_loss": 0.7901,
+  "test_accuracy": 0.6522,
+  "test_precision_macro": 0.6456,
+  "test_recall_macro": 0.6522,
+  "test_f1_macro": 0.6405,
+  "confusion_matrix": [
+    [
+      20,
+      3,
+      0
+    ],
+    [
+      6,
+      10,
+      7
+    ],
+    [
+      4,
+      4,
+      15
+    ]
+  ],
+  "per_class_report": {
+    "setosa": {
+      "precision": 0.6667,
+      "recall": 0.8696,
+      "f1_score": 0.7547,
+      "support": 23
+    },
+    "versicolor": {
+      "precision": 0.5882,
+      "recall": 0.4348,
+      "f1_score": 0.5,
+      "support": 23
+    },
+    "virginica": {
+      "precision": 0.6818,
+      "recall": 0.6522,
+      "f1_score": 0.6667,
+      "support": 23
+    }
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.1802,
+      "train_accuracy": 0.3968,
+      "val_loss": 0.9513,
+      "val_accuracy": 0.5455
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8306,
+      "train_accuracy": 0.6095,
+      "val_loss": 0.8627,
+      "val_accuracy": 0.6061
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7084,
+      "train_accuracy": 0.7302,
+      "val_loss": 0.9047,
+      "val_accuracy": 0.5909
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.647,
+      "train_accuracy": 0.746,
+      "val_loss": 0.8954,
+      "val_accuracy": 0.6212
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5231,
+      "train_accuracy": 0.8413,
+      "val_loss": 0.9574,
+      "val_accuracy": 0.5909
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5443,
+      "train_accuracy": 0.8286,
+      "val_loss": 0.9198,
+      "val_accuracy": 0.5909
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.4581,
+      "train_accuracy": 0.8603,
+      "val_loss": 0.9095,
+      "val_accuracy": 0.6061
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.433,
+      "train_accuracy": 0.8794,
+      "val_loss": 0.9689,
+      "val_accuracy": 0.6212
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.4166,
+      "train_accuracy": 0.8857,
+      "val_loss": 0.9904,
+      "val_accuracy": 0.6212
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.3457,
+      "train_accuracy": 0.9492,
+      "val_loss": 0.997,
+      "val_accuracy": 0.5909
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.3626,
+      "train_accuracy": 0.9333,
+      "val_loss": 0.9984,
+      "val_accuracy": 0.5909
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.3678,
+      "train_accuracy": 0.9143,
+      "val_loss": 0.9871,
+      "val_accuracy": 0.5909
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.3631,
+      "train_accuracy": 0.9238,
+      "val_loss": 0.9944,
+      "val_accuracy": 0.5909
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.363,
+      "train_accuracy": 0.9175,
+      "val_loss": 0.979,
+      "val_accuracy": 0.5909
+    }
+  ],
+  "plots": {
+    "training_curves": "/static/plots/image_training_curves.png",
+    "confusion_matrix": "/static/plots/image_confusion_matrix.png"
+  },
+  "trained_at": "2026-12-12T05:45:17.524946+00:00"
+}

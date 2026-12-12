@@ -1,0 +1,71 @@
+{
+  "setosa": [
+    {
+      "url": "/static/gallery/setosa/setosa_gallery_1.jpg",
+      "attribution": "(c) Susan Elliott, some rights reserved (CC BY-NC)",
+      "license_code": "cc-by-nc",
+      "observation_url": "http://www.inaturalist.org/observations/503189",
+      "taxon_name": "Iris setosa"
+    },
+    {
+      "url": "/static/gallery/setosa/setosa_gallery_2.jpg",
+      "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
+      "license_code": "cc-by",
+      "observation_url": "http://www.inaturalist.org/observations/3266487",
+      "taxon_name": "Iris setosa"
+    },
+    {
+      "url": "/static/gallery/setosa/setosa_gallery_3.jpg",
+      "attribution": "(c) Jason Grant, some rights reserved (CC BY)",
+      "license_code": "cc-by",
+      "observation_url": "http://www.inaturalist.org/observations/3677386",
+      "taxon_name": "Iris setosa"
+    }
+  ],
+  "versicolor": [
+    {
+      "url": "/static/gallery/versicolor/versicolor_gallery_1.jpg",
+      "attribution": "(c) botanygirl, some rights reserved (CC BY)",
+      "license_code": "cc-by",
+      "observation_url": "http://www.inaturalist.org/observations/328978",
+      "taxon_name": "Iris versicolor"
+    },
+    {
+      "url": "/static/gallery/versicolor/versicolor_gallery_2.jpg",
+      "attribution": "(c) trickygoose, some rights reserved (CC BY-NC)",
+      "license_code": "cc-by-nc",
+      "observation_url": "http://www.inaturalist.org/observations/858129",
+      "taxon_name": "Iris versicolor"
+    },
+    {
+      "url": "/static/gallery/versicolor/versicolor_gallery_3.jpg",
+      "attribution": "(c) botany08, some rights reserved (CC BY)",
+      "license_code": "cc-by",
+      "observation_url": "http://www.inaturalist.org/observations/1701231",
+      "taxon_name": "Iris versicolor"
+    }
+  ],
+  "virginica": [
+    {
+      "url": "/static/gallery/virginica/virginica_gallery_1.jpg",
+      "attribution": "(c) Ben VanderWeide, some rights reserved (CC BY-NC)",
+      "license_code": "cc-by-nc",
+      "observation_url": "http://www.inaturalist.org/observations/1736377",
+      "taxon_name": "Iris virginica"
+    },
+    {
+      "url": "/static/gallery/virginica/virginica_gallery_2.jpg",
+      "attribution": "(c) ThePrairiePreacher, some rights reserved (CC BY-NC)",
+      "license_code": "cc-by-nc",
+      "observation_url": "http://www.inaturalist.org/observations/1793166",
+      "taxon_name": "Iris virginica"
+    },
+    {
+      "url": "/static/gallery/virginica/virginica_gallery_3.jpg",
+      "attribution": "(c) Corey Lange, some rights reserved (CC BY-NC)",
+      "license_code": "cc-by-nc",
+      "observation_url": "http://www.inaturalist.org/observations/3262634",
+      "taxon_name": "Iris virginica"
+    }
+  ]
+}

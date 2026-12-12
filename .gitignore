@@ -1,0 +1,28 @@
+# Python & virtual environments
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Node & Vite build artifacts
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# Raw downloaded training images (reproducible via backend/ml/download_images.py)
+backend/ml/data/raw_images/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
