@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.lavender-grid-bg {
+  background-color: #faf8ff;
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(139, 92, 246, 0.09) 0%, transparent 38%),
+    radial-gradient(circle at 88% 18%, rgba(59, 130, 246, 0.08) 0%, transparent 36%),
+    radial-gradient(circle at 50% 90%, rgba(167, 139, 250, 0.07) 0%, transparent 45%);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(139, 92, 246, 0.14);
+  box-shadow: 0 10px 30px -12px rgba(76, 29, 149, 0.09);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.35s ease-out both;
+}
