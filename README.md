@@ -2,6 +2,8 @@
 
 Iris AI classifies *Iris setosa*, *Iris versicolor*, and *Iris virginica* using two independent machine learning pipelines paired with a React + TypeScript + Tailwind CSS web interface and a FastAPI backend.
 
+## Intern ID : CIS753
+
 ## Features
 
 - **Measurement-Based Classification (Scikit-learn)**: Validates sepal length/width and petal length/width (cm), predicts species probabilities using a calibrated Linear Discriminant Analysis pipeline trained on Fisher's 150-record dataset, and explains per-feature contributions alongside optional supplementary flower colour analysis.
